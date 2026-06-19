@@ -11,7 +11,7 @@
         <meta charset="UTF-8"/>
         <title>xml-сортировка</title>
       </head>
-      <body> <!-- Так как я не знал нужно делать полностью как в примере или нет, то сделал почти точно под resultat.html файла -->
+      <body> 
         <h1>Города и компании</h1>
         <ul>
           <xsl:for-each select="item[generate-id() = generate-id(key('cityKey', @city)[1])]"> 
